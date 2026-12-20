@@ -28,12 +28,10 @@ Built with **Python 3.12**, **Streamlit**, **Pandas**, **NumPy**, **SciPy (HiGHS
 
 ## 📸 Screenshots
 
-> _Replace the placeholders below with screenshots captured from your running instance (`streamlit run app.py`)._
-
 | Dashboard Overview & KPI Cards | SoC Trajectory & Power Dispatch |
 | :---: | :---: |
-| ![Dashboard Overview Placeholder](docs/screenshots/dashboard_overview.png) | ![SoC Trajectory Placeholder](docs/screenshots/soc_and_dispatch.png) |
-| *KPI summary strip and hourly DE-LU spot price chart with green charging and red discharging windows.* | *Continuous battery SoC operating envelope, bidirectional kW dispatch, and CSV schedule inspector.* |
+| ![Dashboard Overview & KPI Cards](docs/screenshots/dashboard_overview.png) | ![SoC Trajectory & Power Dispatch](docs/screenshots/soc_and_dispatch.png) |
+| *KPI summary strip and hourly DE-LU spot price chart with green charging and red discharging windows.* | *Continuous battery SoC operating envelope, bidirectional kW dispatch, and cumulative arbitrage cashflow.* |
 
 ---
 
