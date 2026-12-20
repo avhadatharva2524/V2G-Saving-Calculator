@@ -99,27 +99,58 @@ subject to:
 
 ### Prerequisites
 
-- **Python 3.12** (recommended via `brew install python@3.12`, `pyenv`, or `uv`)
+- **Git** (`git --version`)
+- **Python 3.12+** (recommended via `brew install python@3.12`, [python.org](https://www.python.org/downloads/), `pyenv`, or `uv`)
 
-### Quickstart
+### Fresh Setup (If Cloning from GitHub on Another Machine)
+
+#### macOS / Linux
 
 ```bash
-# 1. Navigate to the project directory
-cd v2g-savings-calculator-germany
+# 1. Clone the repository from GitHub
+git clone https://github.com/avhadatharva2524/V2G-Saving-Calculator.git
+cd V2G-Saving-Calculator
 
-# 2. Create and activate a Python 3.12 virtual environment
-python3.12 -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+# 2. Create and activate a Python virtual environment
+python3.12 -m venv .venv   # Or: python3 -m venv .venv
+source .venv/bin/activate
 
-# 3. Install dependencies
+# 3. Upgrade pip and install all dependencies
 pip install --upgrade pip
 pip install -r requirements.txt
 
-# 4. Launch the Streamlit web application
-streamlit run app.py
+# 4. Launch the Streamlit web application (opens browser automatically)
+streamlit run app.py --server.headless false
 ```
 
-The app will open automatically in your browser at `http://localhost:8501`.
+#### Windows (PowerShell)
+
+```powershell
+# 1. Clone the repository from GitHub
+git clone https://github.com/avhadatharva2524/V2G-Saving-Calculator.git
+cd V2G-Saving-Calculator
+
+# 2. Create and activate a Python virtual environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+# 3. Upgrade pip and install all dependencies
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+# 4. Launch the Streamlit web application (opens browser automatically)
+streamlit run app.py --server.headless false
+```
+
+The app will open automatically in your browser at `http://localhost:8501` (press `Ctrl + C` in the terminal to stop the server).
+
+### Running Again Later (After Initial Setup)
+
+```bash
+cd V2G-Saving-Calculator
+source .venv/bin/activate   # Windows PowerShell: .\.venv\Scripts\Activate.ps1
+streamlit run app.py --server.headless false
+```
 
 ### Running Unit Tests
 
